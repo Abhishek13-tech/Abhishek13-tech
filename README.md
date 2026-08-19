@@ -102,7 +102,6 @@ I use GitHub to document my learning, build projects and improve my development 
 ## 🤝 Connect With Me
 
 * 💼 LinkedIn: **https://www.linkedin.com/in/abhishek-kumar-806161227**
-* 🌐 Portfolio: ****
 * 📧 Email: **rajabhishek44561@gmail.com**
 
 ---
