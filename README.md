@@ -1,109 +1,184 @@
-# 👋 Hi, I'm Abhishek kumar
+# 👋 Hi, I'm Abhishek Kumar
 
-🎓 **B.Tech Computer Science & Engineering Student**
+### 🐍 Python Developer | 📊 Data Analyst | 🤖 AI/ML Enthusiast
 
-💻 Interested in **Data Analytics, AI/ML & Full-Stack Development**
+🎓 B.Tech Computer Science & Engineering Student
 
-🚀 I enjoy building practical projects and learning technologies that solve real-world problems.
+I'm a passionate Python Developer who enjoys building practical applications, solving real-world problems, and transforming raw data into meaningful insights.
+
+I work with Python, SQL, Data Analytics, Machine Learning, and backend development. I love exploring new technologies, developing projects, and continuously improving my technical skills.
+
+🌐 **Explore My Portfolio:** [Visit My Portfolio](https://abhishek13-tech.github.io/abhishek-portfolio/)
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-**Programming**
+### 💻 Programming Languages
+- Python
+- SQL
+- JavaScript
+- HTML5
+- CSS3
 
-* Python
-* SQL
-* JavaScript
-* HTML
-* CSS
+### 🐍 Python Development
+- Core Python
+- Object-Oriented Programming (OOP)
+- FastAPI
+- Flask
+- REST API Development
+- PyMuPDF & PyTesseract
+- API Integration
 
-**Data & Analytics**
+### 📊 Data Analytics & Data Science
+- Pandas
+- NumPy
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL Data Analysis
+- Statistical Analysis
+- Data Visualization
+- Scikit-learn
 
-* Pandas
-* NumPy
-* Data Cleaning
-* Exploratory Data Analysis
-* SQL Analytics
+### 🤖 AI & Machine Learning
+- Machine Learning Fundamentals
+- Supervised & Unsupervised Learning
+- Model Training & Evaluation
+- Deep Learning Fundamentals
+- TensorFlow
+- OCR & AI Integration
 
-**Development**
+### 🗄️ Databases
+- MySQL
+- MongoDB
+- SQLite
 
-* React
-* FastAPI
-* REST APIs
-* MongoDB
-* Git & GitHub
-
-**Currently Learning**
-
-* Data Analytics
-* Machine Learning
-* Advanced Python
-* Data Visualization
+### 🔧 Tools & Technologies
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+- Power BI (Learning)
+- AWS (Learning)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔐 Aadhaar OCR — Full-Stack Web App
+### 🔐 1. Aadhaar OCR – AI-Powered Document Scanner
 
-AI-powered document scanning application with authentication, OCR, masked Aadhaar information, scan history and MongoDB integration.
+A full-stack web application that extracts information from Aadhaar documents using OCR and provides secure document management.
 
-**Tech:** React • FastAPI • MongoDB • JWT • AI/OCR
+**Key Features:**
+- AI-powered document text extraction
+- Aadhaar information masking
+- JWT-based authentication
+- Scan history management
+- MongoDB integration
 
-🌐 **Live Demo:** https://aadhaar-scan-system.vercel.app
+**Tech Stack:** Python • FastAPI • React.js • MongoDB • JWT • OCR
 
----
+🌐 [Live Demo](https://aadhaar-scan-system.vercel.app)
 
-### 📊 Data Analytics Projects
+### ❤️ 2. Health Data Analytics & Machine Learning
 
-Currently building projects focused on:
+A healthcare data analytics project focused on extracting medical information, structuring patient records, and analyzing healthcare datasets.
 
-* Sales Analytics
-* Customer Analysis
-* SQL Data Analysis
-* Data Visualization
-* Business Insights
+**Key Features:**
+- Medical report OCR extraction
+- Structured database design
+- Data cleaning and preprocessing
+- Healthcare data analysis
+- Machine Learning implementation
 
----
+**Tech Stack:** Python • Pandas • SQLite • SQL • Scikit-learn • OCR
 
-## 🎯 Career Goal
+### 🔍 3. TRUTHCHECK – AI-Based Fake Media Detection
 
-I'm currently focused on improving my **Data Analytics, Python, SQL and AI/ML skills** and looking for opportunities where I can apply them to real-world problems.
+An AI/ML project focused on identifying potentially manipulated digital media using deep learning techniques.
 
----
+**Key Features:**
+- Image classification
+- Deep learning model training
+- MobileNetV2 architecture
+- Prediction and detection pipeline
 
-## 📚 What I'm Learning
-
-```text
-Python
-   ↓
-Advanced Python
-   ↓
-SQL
-   ↓
-Data Analysis
-   ↓
-Data Visualization
-   ↓
-Statistics
-   ↓
-Machine Learning
-```
+**Tech Stack:** Python • TensorFlow • MobileNetV2 • Flask • MediaPipe
 
 ---
 
-## 📈 GitHub
+## 📚 Currently Learning
 
-I use GitHub to document my learning, build projects and improve my development skills through consistent practice.
+- Advanced Python Programming
+- Data Structures & Algorithms
+- Advanced SQL & Database Management
+- Data Analytics & Visualization
+- Machine Learning Algorithms
+- Power BI
+- AWS Cloud Fundamentals
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 Career Objective
 
-* 💼 LinkedIn: **https://www.linkedin.com/in/abhishek-kumar-806161227**
-* 📧 Email: **rajabhishek44561@gmail.com**
+My goal is to become a skilled **Python Developer** with strong expertise in Data Analytics and AI/ML.
+
+I'm passionate about developing scalable applications, writing clean and efficient code, working with databases, and building intelligent data-driven solutions.
+
+Currently looking for **Python Developer Internships, Junior Python Developer roles, and Data Analytics opportunities** where I can learn, contribute, and grow professionally.
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🌐 Connect With Me
+
+- 🌐 **Portfolio:** [Visit My Portfolio](https://abhishek13-tech.github.io/abhishek-portfolio/)
+- 💻 **GitHub:** [abhishek13-tech](https://github.com/abhishek13-tech)
+- 💼 **LinkedIn:** [Abhishek Kumar](https://www.linkedin.com/in/abhishek-kumar-806161227)
+- 📧 **Email:** [rajabhishek44561@gmail.com](mailto:rajabhishek44561@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishek13-tech&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek13-tech&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+</p>
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=abhishek13-tech&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+</p>
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishek13-tech&theme=tokyo-night&hide_border=true&area=true"
+       width="100%"
+       alt="GitHub Contribution Activity Graph"/>
+</p>
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abhishek13-tech&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+</p>
+
+
+
+## 🏆 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/urveeshdigital/Health_DataSet">
+    <img src="https://img.shields.io/badge/❤️_Health_DataSet-Healthcare_Analytics-blue?style=for-the-badge" alt="Health DataSet"/>
+  </a>
+  <a href="https://github.com/abhishek13-tech/TRUTHCHECK">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek13-tech&repo=TRUTHCHECK&theme=tokyonight&hide_border=true" width="48%" alt="TRUTHCHECK"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>❤️ Health DataSet</b> — Medical OCR, Healthcare Analytics & Machine Learning
+  <br/>
+  <b>🔍 TRUTHCHECK</b> — AI-Based Media Authenticity Detection
+</p>
